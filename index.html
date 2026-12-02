@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="background-color:#1a3650">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a3650">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="大数据复习助手">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="大数据复习助手">
+  <title>大数据复习助手</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <style>html{background-color:#1a3650}body{margin:0;background-color:#d3dce4}</style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1><a href="#/">大数据复习助手</a></h1>
+    </div>
+  </header>
+  <div class="shell">
+    <main id="app">
+      <p class="muted">正在载入……</p>
+      <noscript><p>请启用 JavaScript。讲义在浏览器里打开。</p></noscript>
+    </main>
+  </div>
+  <nav class="tabbar" aria-label="主导航">
+    <div class="tabbar-inner">
+      <a href="#/" data-nav="notes">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 3.5h7.2L19 8.2V20.5H7z"></path>
+          <path d="M14 3.7V8.2H19"></path>
+          <path d="M10 12h6M10 15.5h6"></path>
+        </svg>
+        <span>讲义</span>
+      </a>
+      <a href="#/search" data-nav="search">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="5.25"></circle>
+          <path d="M15.2 15.2L19.2 19.2"></path>
+        </svg>
+        <span>搜索</span>
+      </a>
+    </div>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
